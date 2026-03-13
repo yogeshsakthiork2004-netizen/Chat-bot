@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogesh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Background elements for aesthetic appeal -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+
+        <div class="chat-wrapper">
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="avatar">
+                        <i class="fa-solid fa-robot"></i>
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div>
+                        <h1>Yogesh</h1>
+                        <span class="status-text">Online</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="action-btn" title="Settings"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                </div>
+            </header>
+
+            <main class="chat-container" id="chat-container">
+                <div class="message bot-message">
+                    <div class="message-bubble">
+                        Hello! I'm Yogesh. How can I help you today?
+                    </div>
+                    <span class="message-time">Now</span>
+                </div>
+            </main>
+
+            <footer class="chat-input-area">
+                <form id="chat-form" class="input-form">
+                    <button type="button" class="attachment-btn" title="Attach"><i
+                            class="fa-solid fa-paperclip"></i></button>
+                    <input type="text" id="message-input" placeholder="Type your message..." autocomplete="off"
+                        required>
+                    <button type="submit" class="send-btn" id="send-btn" title="Send Message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
